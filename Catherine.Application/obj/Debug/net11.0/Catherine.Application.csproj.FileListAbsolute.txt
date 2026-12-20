@@ -1,0 +1,15 @@
+C:\dev\catherine\Catherine.Application\bin\Debug\net11.0\Catherine.Application.deps.json
+C:\dev\catherine\Catherine.Application\bin\Debug\net11.0\Catherine.Application.dll
+C:\dev\catherine\Catherine.Application\bin\Debug\net11.0\Catherine.Application.pdb
+C:\dev\catherine\Catherine.Application\bin\Debug\net11.0\Catherine.Domain.dll
+C:\dev\catherine\Catherine.Application\bin\Debug\net11.0\Catherine.Domain.pdb
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.csproj.AssemblyReference.cache
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.AssemblyInfoInputs.cache
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.AssemblyInfo.cs
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.csproj.CoreCompileInputs.cache
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherin.FA1A0FCA.Up2Date
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.dll
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\refint\Catherine.Application.dll
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\Catherine.Application.pdb
+C:\dev\catherine\Catherine.Application\obj\Debug\net11.0\ref\Catherine.Application.dll

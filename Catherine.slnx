@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Catherine.API/Catherine.API.csproj" />
+  <Project Path="Catherine.Application/Catherine.Application.csproj" />
+  <Project Path="Catherine.Domain/Catherine.Domain.csproj" />
+  <Project Path="Catherine.Infrastructure/Catherine.Infrastructure.csproj" />
+  <Project Path="Catherine.Persistence/Catherine.Persistence.csproj" />
+</Solution>
