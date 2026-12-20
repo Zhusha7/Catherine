@@ -176,3 +176,4 @@ C:\dev\catherine\Catherine.API\obj\Debug\net11.0\refint\Catherine.API.dll
 C:\dev\catherine\Catherine.API\obj\Debug\net11.0\Catherine.API.pdb
 C:\dev\catherine\Catherine.API\obj\Debug\net11.0\Catherine.API.genruntimeconfig.cache
 C:\dev\catherine\Catherine.API\obj\Debug\net11.0\ref\Catherine.API.dll
+C:\dev\catherine\Catherine.API\obj\Debug\net11.0\Catherine.API.sourcelink.json

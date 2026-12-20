@@ -18,3 +18,4 @@ C:\dev\catherine\Catherine.Persistence\obj\Debug\net11.0\refint\Catherine.Persis
 C:\dev\catherine\Catherine.Persistence\obj\Debug\net11.0\Catherine.Persistence.pdb
 C:\dev\catherine\Catherine.Persistence\obj\Debug\net11.0\Catherine.Persistence.genruntimeconfig.cache
 C:\dev\catherine\Catherine.Persistence\obj\Debug\net11.0\ref\Catherine.Persistence.dll
+C:\dev\catherine\Catherine.Persistence\obj\Debug\net11.0\Catherine.Persistence.sourcelink.json

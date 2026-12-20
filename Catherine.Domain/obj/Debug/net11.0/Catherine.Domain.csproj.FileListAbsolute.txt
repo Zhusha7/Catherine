@@ -10,3 +10,4 @@ C:\dev\catherine\Catherine.Domain\obj\Debug\net11.0\refint\Catherine.Domain.dll
 C:\dev\catherine\Catherine.Domain\obj\Debug\net11.0\Catherine.Domain.pdb
 C:\dev\catherine\Catherine.Domain\obj\Debug\net11.0\ref\Catherine.Domain.dll
 C:\dev\catherine\Catherine.Domain\obj\Debug\net11.0\Catherin.92E8440B.Up2Date
+C:\dev\catherine\Catherine.Domain\obj\Debug\net11.0\Catherine.Domain.sourcelink.json
